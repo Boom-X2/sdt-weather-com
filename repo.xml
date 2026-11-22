@@ -3,13 +3,13 @@
         <title lang="EN">SuperDateTime Repository</title>
     </details>
     <plugins>
-        <plugin name="SuperDateTime" version="5.12.21" minTarget="7.4" maxTarget="*">
+        <plugin name="SuperDateTime" version="5.12.22" minTarget="7.4" maxTarget="*">
             <title lang="EN">SuperDateTime</title>
             <desc lang="EN">Displays local time, date, weather, sports, and stock information.</desc>
-            <changes lang="EN">Allow for entry of personal WU API key.</changes>
+            <changes lang="EN">Fixed Overtime game clock for CBB games.</changes>
             <catagory>information</catagory>
-            <url>https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.21/SuperDateTime.zip</url>
-            <sha>379f3e83ae306831cf945517748c343cafa1a2e9</sha>
+            <url>https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.22/SuperDateTime.zip</url>
+            <sha>db49aeb21d83c0affc14ad75bc6c8ecb30d69389</sha>
             <link>https://github.com/boom-X2/sdt-weather-com/</link>
             <icon>https://raw.githubusercontent.com/boom-X2/sdt-weather-com/main/30.png</icon>
             <creator>G Brown, D Grossman</creator>
