@@ -3,13 +3,14 @@
         <title lang="EN">SuperDateTime Repository</title>
     </details>
     <plugins>
-        <plugin name="SuperDateTime" version="5.12.22" minTarget="7.4" maxTarget="*">
+        <plugin name="SuperDateTime" version="5.12.23" minTarget="7.4" maxTarget="*">
             <title lang="EN">SuperDateTime</title>
             <desc lang="EN">Displays local time, date, weather, sports, and stock information.</desc>
-            <changes lang="EN">Fixed Overtime game clock for CBB games.</changes>
+            <changes lang="EN">Fixed overtime detection in CFB games.
+			Removed leading space from "Low" for Jive based displays.</changes>
             <catagory>information</catagory>
-            <url>https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.22/SuperDateTime.zip</url>
-            <sha>db49aeb21d83c0affc14ad75bc6c8ecb30d69389</sha>
+            <url>https://github.com/Boom-X2/sdt-weather-com/releases/download/5.12.23/SuperDateTime.zip</url>
+            <sha>d87431ca5e90a9eadc4b32cbd2d24dd641260418</sha>
             <link>https://github.com/boom-X2/sdt-weather-com/</link>
             <icon>https://raw.githubusercontent.com/boom-X2/sdt-weather-com/main/30.png</icon>
             <creator>G Brown, D Grossman</creator>
